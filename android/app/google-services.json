@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "804772484096",
+    "project_id": "quickseat-44647",
+    "storage_bucket": "quickseat-44647.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:804772484096:android:bd714df1c608ea76fdf4e5",
+        "android_client_info": {
+          "package_name": "com.example.quickseat_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAy61shvOspT3WToWZf72Qn-8GLz3IIZnU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
